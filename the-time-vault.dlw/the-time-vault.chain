@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1505
+slug  : the-time-vault
+seal  : 683d973686673cd7dc0be89b8c65cc1c22f5df2044feee6c89ec93ea92d1f803
+prev  : 6a38199e91d98309569c09fa2f4f317422b72123386053c1495d50504181d86f
+link  : 8f8d3982df25ecd8243b31311af1670b6e1c9fba94ad0a9eed1732d04b8b7a19
+head  : 117960589ab3434a71703add09b59af6906b1cf738b4485fa23e9f29718a6458
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
